@@ -1,0 +1,39 @@
+{
+	"name": "pi-plannotator-bridge",
+	"version": "0.1.0",
+	"description": "Pi extension that exposes plannotator's plan-review event API as an agent-callable tool. Lets the main agent autonomously open a markdown plan in plannotator's browser review UI and await the user's approve/deny + feedback decision — without requiring plan-mode toggle.",
+	"keywords": [
+		"pi",
+		"pi-coding-agent",
+		"pi-extension",
+		"pi-package",
+		"plannotator",
+		"plan-review",
+		"bridge"
+	],
+	"author": "Thiago Rapini Alves <thiago@rapinialves.com>",
+	"license": "MIT",
+	"type": "module",
+	"main": "src/index.ts",
+	"files": [
+		"src/**/*.ts",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": ">=0.74.0"
+	},
+	"dependencies": {
+		"@sinclair/typebox": "^0.32.0"
+	},
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"typescript": "^5.5.0",
+		"vitest": "^2.0.0"
+	}
+}

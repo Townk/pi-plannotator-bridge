@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+.vitest-cache/
+.DS_Store
+*.log
+
+tsconfig.json
+vitest.config.ts
+vitest.config.js
+
+tests/
+**/*.test.ts
+**/*.spec.ts
